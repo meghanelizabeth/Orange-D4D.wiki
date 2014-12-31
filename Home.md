@@ -27,11 +27,11 @@ http://cdb.io/13s0Kn6
 Calls to Tivaouane 1/16/2013 to 1/30/2013 - Gamou on 1/23/2013
 http://cdb.io/1zPc5tf
 
-Calls from Touba
-http://cdb.io/13q15Ha 12/15/2013 to 12/30/2013 - Magal 12/22/2012
+Calls from Touba 12/15/2013 to 12/30/2013 - Magal 12/22/2012
+http://cdb.io/13q15Ha 
 
-Calls to Touba Incoming calls - to Touba
-http://cdb.io/1vcpYgV 12/15/2013 to 12/30/2013 - Magal 12/22/2012
+Calls to Touba 12/15/2013 to 12/30/2013 - Magal 12/22/2012
+http://cdb.io/1vcpYgV 
 
 Health 2011
 http://cdb.io/1zqjufE
