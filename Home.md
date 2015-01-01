@@ -42,5 +42,9 @@ http://cdb.io/1vcpYgV
 Health 2011
 http://cdb.io/1zqjufE
 
+![](http://csis.pace.edu/~scharff/d4d2014/Health2011.png)
+
 Health 2012
 http://cdb.io/1zqjX1t
+
+![](http://csis.pace.edu/~scharff/d4d2014/Health2011.png)
