@@ -2,6 +2,8 @@ D4D2014 http://d4d.orange.com
 
 ## Human Mobility during Religious Festivals in Senegal: An Orange Mobile Dataset Analysis
 
+![pace](http://csis.pace.edu/~scharff/d4d2014/logopace.png) ![gw](http://csis.pace.edu/~scharff/d4d2014/logogw.jpg) ![ucad](http://csis.pace.edu/~scharff/d4d2014/logoucad.jpg) ![ugb](http://csis.pace.edu/~scharff/d4d2014/logougb.jpg)  
+
 ### Team
 Christelle Scharff, Ph.D. (Principal Investigator), Pace University, New York, NY, USA, Seidenberg School of Computer Science and Information Systems, Department of Computer Science, cscharff@pace.edu 
 
