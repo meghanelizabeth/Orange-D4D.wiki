@@ -19,11 +19,11 @@ Briana Vecchione, BS Computer Science Candidate, Pace University, New York, NY, 
 
 ### Research report
 
-https://docs.google.com/document/d/1wjsAtJdmZ9kLwXhavgOlXCoainMDL1FyzAEe4UoqhBI/edit#
+[Access the report](http://bit.ly/1EQGqNz)
 
 ### Poster
 
-[http://csis.pace.edu/~scharff/d4d2014/scharffposterd4d2014.pdf](Access the poster)
+[Access the poster](http://bit.ly/1BpihHR)
 
 ### Visualizations
 
