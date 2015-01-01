@@ -23,7 +23,7 @@ https://docs.google.com/document/d/1wjsAtJdmZ9kLwXhavgOlXCoainMDL1FyzAEe4UoqhBI/
 
 ### Poster
 
-
+[http://csis.pace.edu/~scharff/d4d2014/scharffposterd4d2014.pdf](Access the poster)
 
 ### Visualizations
 
