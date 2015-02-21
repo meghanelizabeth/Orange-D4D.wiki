@@ -15,8 +15,6 @@ Fatou Maria Drame, Ph.D. (co-PI), Gaston Berger University, St Louis, Senegal, G
 
 Meghan Jordan, MS Computer Science Candidate (co-PI), Pace University, New York, NY, USA, Seidenberg School of Computer Science and Information Systems, Department of Computer Science, meghan.jordan@pace.edu 
 
-Briana Vecchione, BS Computer Science Candidate, Pace University, New York, NY, USA, Seidenberg School of Computer Science and Information Systems, Department of Computer Science, bv26460n@pace.edu  
-
 ### Research report
 
 [Access the report](http://bit.ly/1EQGqNz)
